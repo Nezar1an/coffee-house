@@ -667,46 +667,36 @@ footer > a:last-child {
     .menu-card-image {
         height: 220px;
     }
+}
 /* ===== ИСПРАВЛЕНИЕ МОБИЛЬНОГО ВЫРАВНИВАНИЯ ===== */
-
-  @media (max-width: 768px) {
-
-    * {
-        box-sizing: border-box;
-    }
-
-    html, body {
-        width: 100%;
-        overflow-x: hidden;
-    }
+@media screen and (max-width: 768px) {
 
     .container {
-        width: calc(100% - 40px);
-        max-width: 100%;
-        margin-left: auto;
-        margin-right: auto;
+        width: 92%;
+        margin: 0 auto;
     }
 
-    .hero-content,
-    .about-content,
-    .section-heading,
-    .contacts-grid {
-        width: 100%;
-        max-width: 100%;
+    .hero-content {
+        padding: 20px 0;
     }
 
-    .hero h1,
-    .about h2,
-    .menu h2,
-    .contacts h2 {
-        max-width: 100%;
-        overflow-wrap: break-word;
+    .hero h1 {
+        font-size: 32px;
     }
 
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero img,
     img {
         max-width: 100%;
+        height: auto;
     }
-}
-body {
-    background-color: #EFE2CC;
+
+    .menu-grid,
+    .contacts-grid {
+        grid-template-columns: 1fr;
+    }
+
 }
