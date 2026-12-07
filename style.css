@@ -667,10 +667,9 @@ footer > a:last-child {
     .menu-card-image {
         height: 220px;
     }
-}
 /* ===== ИСПРАВЛЕНИЕ МОБИЛЬНОГО ВЫРАВНИВАНИЯ ===== */
 
-@media (max-width: 768px) {
+  @media (max-width: 768px) {
 
     * {
         box-sizing: border-box;
