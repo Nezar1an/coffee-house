@@ -707,3 +707,6 @@ footer > a:last-child {
         max-width: 100%;
     }
 }
+body {
+    background-color: #EFE2CC;
+}
